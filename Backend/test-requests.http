@@ -1,0 +1,32 @@
+### Test the SearchProducts endpoint
+
+POST http://localhost:5000/api/products/search
+Content-Type: application/json
+
+{
+  "searchTerm": "Wireless",
+  "status": "Available",
+  "pageNumber": 1,
+  "pageSize": 10
+}
+
+###
+
+POST http://localhost:5000/api/products/search
+Content-Type: application/json
+
+{
+  "status": "Discontinued",
+  "pageNumber": 1,
+  "pageSize": 5
+}
+
+###
+
+POST http://localhost:5000/api/products/search
+Content-Type: application/json
+
+{
+  "pageNumber": 1,
+  "pageSize": 20
+}
