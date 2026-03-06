@@ -16,13 +16,6 @@ export async function searchProducts(request: SearchProductsRequest): Promise<Se
   // 1. Make POST request to http://localhost:5000/api/products/search
   // 2. Send request payload
   // 3. Handle response and return response.data
-  
-  // Example structure:
-  // const response = await axios.post<SearchProductsResponse>(
-  //   'http://localhost:5000/api/products/search',
-  //   request
-  // );
-  // return response.data;
 
   throw new Error('Not implemented - TODO: Implement searchProducts function');
 }
