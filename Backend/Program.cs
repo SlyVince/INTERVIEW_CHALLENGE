@@ -4,7 +4,7 @@ using FastEndpoints.Swagger;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add FastEndpoints
-builder.Services.AddFastEndpoints();
+builder.Services.AddFastEndpoints(x => x.IncludeAbstractValidators = true);
 
 // Add Swagger
 builder.Services.SwaggerDocument(o =>

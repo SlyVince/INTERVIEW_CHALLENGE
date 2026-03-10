@@ -17,8 +17,13 @@
 
 ### Setup & Running
 
-**Verify Backend (Already Running):**
+**Verify Backend**
 ```powershell
+cd Backend-Complete
+dotnet restore
+dotnet build
+dotnet run
+
 # Open in browser to verify API is working
 http://localhost:5000/api/health
 # Should show: "Product Search API is running! ✅"

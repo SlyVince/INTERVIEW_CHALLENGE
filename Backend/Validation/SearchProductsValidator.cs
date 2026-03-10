@@ -19,9 +19,7 @@ namespace Interview.Challenge.Validation
         {
             // TODO: Add validation rules here
             // Examples:
-            // RuleFor(x => x.PageSize).InclusiveBetween(1, 100).When(x => x.PageSize.HasValue);
-            // RuleFor(x => x.Status).Must(BeValidStatus).When(x => !string.IsNullOrEmpty(x.Status))
-            //     .WithMessage("Status must be one of: Available, Discontinued, Coming Soon");
+            // RuleFor(x => x.PropertyName).GreaterThanOrEqualTo(1).When(x => x.PropertyName.HasValue);
         }
 
         private bool BeValidStatus(string? status)
